@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poppy Circus</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background-color: #f5f5f5; color: #333; }
+    header { background-image: url('images/_MG_0321.jpg'); background-size: cover; background-position: center; color: #fff; height: 80vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    header h1 { font-size: 3rem; margin: 0; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+    header p { font-size: 1.4rem; margin: 0.5rem 0; text-shadow: 0 1px 3px rgba(0,0,0,0.5); }
+    section { padding: 3rem 1rem; max-width: 1200px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
+    .about { background-color: #fff; border-radius: 8px; padding: 2rem; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .acts-list { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+    .act { flex: 1 1 250px; background-color: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .act img { width: 100%; height: 180px; object-fit: cover; }
+    .act h3 { margin: 1rem; font-size: 1.3rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .gallery-grid img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .contact { background-color: #fff; border-radius: 8px; padding: 2rem; box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center; }
+    .contact form { display: flex; flex-direction: column; gap: 0.75rem; max-width: 400px; margin: auto; }
+    .contact input, .contact textarea { padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+    .contact button { padding: 0.75rem; background: #007bff; color: #fff; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; }
+    .contact button:hover { background: #0056b3; }
+    footer { background: #222; color: #eee; text-align: center; padding: 1.5rem; margin-top: 2rem; }
+    a { color: #007bff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Poppy Circus</h1>
+    <p>Aerial Artist & Performer</p>
+  </header>
+  <section class="about">
+    <h2>About Poppy</h2>
+    <p>Poppy is a Chicago-based circus artist specializing in Lyra (hoop), static trapeze, dance trapeze, straps foundations, sling (hammock), and Chinese pole foundations. She brings grace, strength, and creativity to every performance.</p>
+  </section>
+  <section class="acts">
+    <h2>Acts</h2>
+    <div class="acts-list">
+      <div class="act">
+        <img src="images/_MG_0321.jpg" alt="Lyra (Hoop)">
+        <h3>Lyra (Hoop)</h3>
+      </div>
+      <div class="act">
+        <img src="images/_MG_0316.jpg" alt="Static Trapeze">
+        <h3>Static Trapeze</h3>
+      </div>
+      <div class="act">
+        <img src="images/_MG_0325.jpg" alt="Dance Trapeze">
+        <h3>Dance Trapeze</h3>
+      </div>
+      <div class="act">
+        <img src="images/_MG_0348.jpg" alt="Straps">
+        <h3>Straps (Foundations)</h3>
+      </div>
+      <div class="act">
+        <img src="images/_MG_0357.jpg" alt="Sling (Hammock)">
+        <h3>Sling (Hammock)</h3>
+      </div>
+      <div class="act">
+        <img src="images/_MG_0301.jpg" alt="Chinese Pole">
+        <h3>Chinese Pole (Foundations)</h3>
+      </div>
+    </div>
+  </section>
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/_MG_0301.jpg" alt="Gallery 1">
+      <img src="images/_MG_0316.jpg" alt="Gallery 2">
+      <img src="images/_MG_0321.jpg" alt="Gallery 3">
+      <img src="images/_MG_0322.jpg" alt="Gallery 4">
+      <img src="images/_MG_0325.jpg" alt="Gallery 5">
+      <img src="images/_MG_0348.jpg" alt="Gallery 6">
+      <img src="images/_MG_0357.jpg" alt="Gallery 7">
+    </div>
+  </section>
+  <section class="contact">
+    <h2>Contact & Booking</h2>
+    <p>For bookings, inquiries, or collaborations, please fill out the form below or reach out directly.</p>
+    <form action="https://formspree.io/f/mleyvzwb" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or email directly: <a href="mailto:poppycircusllc@gmail.com">poppycircusllc@gmail.com</a></p>
+    <p>Follow on Instagram: <a href="https://instagram.com/poppy.golightly" target="_blank">@poppy.golightly</a></p>
+  </section>
+  <footer>
+    <p>&copy; 2025 Poppy Circus. All rights reserved.</p>
+  </footer>
+</body>
+</html>
